@@ -52,8 +52,10 @@ This repo demonstrates the Purview compliance-control primitive for Microsoft te
 
 ## CLI
 
+This package is not published on npm. Clone the repository, then run `npm ci` and `npm run build` first.
+
 ```powershell
-npx m365-retention-case fixtures/compliance.json `
+node dist/cli.js fixtures/compliance.json `
     --format json|markdown|summary `
     --now 2026-05-27T08:00:00Z `
     --stale-case-after-days 90 `
